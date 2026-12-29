@@ -1,0 +1,6 @@
+{
+  "name": "PTR 9CT SBR 3D",
+  "description": "Interactive photorealistic 3D model of the PTR 9CT SBR (9x19mm) with CS1 collapsible stock, studio PBR reflections, 360-degree rotation, and firing animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
